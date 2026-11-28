@@ -61,6 +61,13 @@ if(EXISTS "${TIMELINE_JUCE_DIR}/CMakeLists.txt")
     target_link_libraries(TimelineSmoke PRIVATE Timeline ${TIMELINE_WIN_LIBS})
     if(WIN32)
         target_sources(TimelineSmoke PRIVATE Source/platform/win_manifest.rc)
+        if(MSVC)
+            # These targets embed app.manifest via their .rc files. MSVC's generated
+            # manifest would duplicate resource 1 (executables) or 2 (the VST3 DLL).
+            foreach(timelineTarget Timeline_VST3 Timeline_Standalone TimelineSmoke)
+                target_link_options(${timelineTarget} PRIVATE /MANIFEST:NO)
+            endforeach()
+        endif()
     endif()
     add_test(NAME TimelineSmoke COMMAND TimelineSmoke)
     if(NOT MSVC)

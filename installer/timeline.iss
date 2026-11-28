@@ -45,7 +45,6 @@ PrivilegesRequired=admin
 VersionInfoDescription={#MyAppName} {#MyAppVersion} setup
 VersionInfoProductName={#MyAppName}
 VersionInfoCompany={#MyAppPublisher}
-VersionInfoVersion={#MyAppVersion}
 
 [Types]
 Name: "full"; Description: "Standalone app and VST3 plugin"

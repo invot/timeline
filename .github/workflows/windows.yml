@@ -48,8 +48,26 @@ jobs:
       - name: Build
         shell: pwsh
         run: |
-          cmake --build build --config Release --parallel
-          if ($LASTEXITCODE -ne 0) { throw "Build failed ($LASTEXITCODE)" }
+          # Only the two packaged targets: the DSP tests and the GUI smoke tool are
+          # developer tools and are not needed to produce the installer.
+          cmake --build build --config Release --parallel --target Timeline_Standalone Timeline_VST3 2>&1 | Tee-Object -FilePath build.log
+          $status = $LASTEXITCODE
+          if ($status -ne 0) {
+            # Surface compiler/linker errors as annotations, which stay readable
+            # without a signed-in download of the job log.
+            Get-Content build.log |
+              Select-String -Pattern ': (error|fatal error) ' |
+              Select-Object -First 10 |
+              ForEach-Object { "::error::$($_.Line)" }
+            throw "Build failed ($status)"
+          }
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
+          if-no-files-found: ignore
 
       - name: Stage binaries
         shell: pwsh
