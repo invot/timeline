@@ -1,6 +1,6 @@
 # timeline
 
-A Windows VST3 and standalone time-shaping effect, with the charcoal/pastel visual language of voxline, SightLine, and humline. Original C++20/JUCE implementation; the supplied commercial plugin and its resources are not included in the build.
+A VST3 and standalone time-shaping effect for Windows and macOS, with the charcoal/pastel visual language of voxline, SightLine, and humline. Original C++20/JUCE implementation; the supplied commercial plugin and its resources are not included in the build.
 
 Draw a 17-point delay curve, choose a cycle from 1/16 note to four bars, and adjust depth, wet/dry mix, smoothing, and output. Six starting patterns: Clean, Repeat, Freeze, Reverse, Tape stop, Half shift. MIDI notes can restart the cycle. Curve points and controls support host automation and session recall.
 
@@ -21,7 +21,17 @@ The standalone editor with a rising time curve.
 
 Download the Windows installer or VST3 ZIP from the [latest release](https://github.com/invot/timeline/releases/latest). Each successful push to `main` replaces that release and moves the `latest` tag to the built commit. The same packages are also saved as GitHub Actions artifacts.
 
-The default Windows build reuses `../SightLine/.tools/JUCE-8.0.6`, its MinGW compiler, and bundled CMake. From PowerShell:
+For a standalone checkout, install JUCE 8.0.6 into the repo's ignored `.tools` directory.
+
+```sh
+git clone --depth 1 --branch 8.0.6 https://github.com/juce-framework/JUCE.git .tools/JUCE-8.0.6
+```
+
+Both scripts also accept a JUCE source path through `TIMELINE_JUCE_DIR` and can reuse `../SightLine/.tools/JUCE-8.0.6`. The `tests` target can build without JUCE.
+
+### Windows
+
+The script uses the sibling SightLine MinGW toolchain when available. For a standalone checkout, install CMake 3.22 or later and Visual Studio with the Desktop development with C++ workload. Pass `-Toolchain MSVC` to select Visual Studio explicitly or `-JuceDir` to override the JUCE source path.
 
 ```powershell
 .\build.ps1
@@ -29,9 +39,19 @@ The default Windows build reuses `../SightLine/.tools/JUCE-8.0.6`, its MinGW com
 .\build.ps1 smoke
 ```
 
-Outputs: `build/Timeline_artefacts/Release/VST3/timeline.vst3` (copy the whole directory into your VST3 folder) and `build/Timeline_artefacts/Release/Standalone/timeline.exe`. The smoke command also creates `docs/screenshots/timeline.png`.
+The VST3 bundle and standalone executable are under `build/windows-msvc/Timeline_artefacts/Release/` or `build/windows-mingw/Timeline_artefacts/Release/`. The smoke command regenerates the screenshots.
 
-For another toolchain use CMake with `-DTIMELINE_JUCE_DIR=<JUCE source directory>`. The DSP tests can build without JUCE.
+### macOS
+
+Install the Xcode command-line tools with `xcode-select --install` and install CMake 3.22 or later.
+
+```sh
+bash build-macos.sh
+bash build-macos.sh tests
+bash build-macos.sh smoke
+```
+
+The build creates `VST3/timeline.vst3` and `Standalone/timeline.app` under `build/macos/Timeline_artefacts/Release/` for the local architecture.
 
 ## Using the curve
 
