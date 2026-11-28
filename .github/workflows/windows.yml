@@ -1,15 +1,21 @@
 name: Windows build
 
 # Builds the VST3 + standalone with MSVC and packages them into a Windows
-# installer on every push. Download the results from the workflow run's
-# Artifacts section.
+# installer on every push to main, replacing the single rolling "latest"
+# release. Results are also available in the workflow run's Artifacts section.
 
 on:
   push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+
+# Prevent an older build from replacing the release from a newer push.
+concurrency:
+  group: release-latest
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -119,3 +125,30 @@ jobs:
           name: timeline-${{ steps.version.outputs.value }}-windows-x64-vst3
           path: dist/*-vst3-windows-x64.zip
           if-no-files-found: error
+
+      - name: Publish the "latest" release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          short="$(git rev-parse --short HEAD)"
+          {
+            echo "Built automatically from $short: $(git log -1 --format=%s)"
+            echo
+            echo "- **timeline-*-setup.exe**: installer for the standalone app and VST3 plugin."
+            echo "- **timeline-*-vst3-windows-x64.zip**: the VST3 bundle on its own."
+            echo
+            echo "This release is replaced on every push to main."
+          } > notes.md
+
+          # Replace the previous release and move its tag to this build's commit.
+          gh release delete latest --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes || true
+          gh release create latest \
+            --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" \
+            --title "latest" \
+            --notes-file notes.md \
+            --latest \
+            dist/*-setup.exe \
+            dist/*-vst3-windows-x64.zip

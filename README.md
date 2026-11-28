@@ -19,6 +19,8 @@ The standalone editor with a rising time curve.
 
 ## Build
 
+Download the Windows installer or VST3 ZIP from the [latest release](https://github.com/invot/timeline/releases/latest). Each successful push to `main` replaces that release and moves the `latest` tag to the built commit. The same packages are also saved as GitHub Actions artifacts.
+
 The default Windows build reuses `../SightLine/.tools/JUCE-8.0.6`, its MinGW compiler, and bundled CMake. From PowerShell:
 
 ```powershell
