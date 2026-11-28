@@ -1,0 +1,231 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"evidence_id\":\"ev_6356adef722590e69411750430c327c914d6f42a4088acb42d399408323db94e\",\"subject\":{\"name\":\"ShaperBox 3.vst3\",\"digest\":{\"sha256\":\"1f499d9a0e3080cc2ebbabab02c93e1e0250ae9b652650632019dacfccfa5254\"},\"local_path\":\"D:/projects/timeline/.tools/reference/{code_GetVST3Dir_64}/ShaperBox 3.vst3\",\"format\":\"pe\",\"architecture\":\"x86_64\"},\"provider\":{\"id\":\"rea-pe-resources\",\"name\":\"REA PE resource parser\",\"version\":\"1\"},\"analysis_profile\":null,\"predicate_type\":\"rea.analysis\",\"operation\":\"inspect_pe_resources\",\"parameters\":{\"path\":\"D:/projects/timeline/.tools/reference/{code_GetVST3Dir_64}/ShaperBox 3.vst3\",\"max_file_bytes\":67108864,\"max_entries\":16384},\"raw_result\":null,\"normalized_result\":{\"artifact\":{\"path\":\"D:/projects/timeline/.tools/reference/{code_GetVST3Dir_64}/ShaperBox 3.vst3\",\"sha256\":\"1f499d9a0e3080cc2ebbabab02c93e1e0250ae9b652650632019dacfccfa5254\",\"bytes\":18935296},\"format\":\"pe32-plus\",\"machine\":34404,\"directory\":{\"rva\":19013632,\"location\":{\"offset\":18816000,\"bytes\":1360},\"data_directory_location\":{\"offset\":432,\"bytes\":8}},\"directories\":[{\"location\":{\"offset\":18816000,\"bytes\":32},\"characteristics\":0,\"timestamp\":0,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":2},{\"location\":{\"offset\":18816032,\"bytes\":24},\"characteristics\":0,\"timestamp\":0,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":18816080,\"bytes\":24},\"characteristics\":0,\"timestamp\":0,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":18816056,\"bytes\":24},\"characteristics\":0,\"timestamp\":0,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":18816104,\"bytes\":24},\"characteristics\":0,\"timestamp\":0,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1}],\"resources\":[{\"index\":0,\"type\":{\"kind\":\"id\",\"id\":16},\"name\":{\"kind\":\"id\",\"id\":1},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":18816016,\"bytes\":8},{\"offset\":18816048,\"bytes\":8},{\"offset\":18816096,\"bytes\":8}],\"data_entry_location\":{\"offset\":18816128,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":19013792,\"location\":{\"offset\":18816160,\"bytes\":556},\"sha256\":\"6fbe2e4a2a1d67554cbab930c4c697782413aaf1a19e89ef18926ff727e77b74\"}},{\"index\":1,\"type\":{\"kind\":\"id\",\"id\":24},\"name\":{\"kind\":\"id\",\"id\":2},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":18816024,\"bytes\":8},{\"offset\":18816072,\"bytes\":8},{\"offset\":18816120,\"bytes\":8}],\"data_entry_location\":{\"offset\":18816144,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":19014352,\"location\":{\"offset\":18816720,\"bytes\":638},\"sha256\":\"f2ce5243294032974bd1a1b5ff9f2f3b1b29e957c59ec6e26caca48745552d76\"}}],\"icon_groups\":[],\"coverage\":{\"status\":\"complete\",\"examined_entries\":6,\"resources\":2},\"limitations\":[\"Static PE32/PE32+ type/name/language resource inventory; payloads other than RT_GROUP_ICON remain opaque.\",\"Icon candidates are resource-table relationships. Language fallback, image decoding and actual shell/window loading are not observed.\",\"Exact shared byte ranges are retained; non-identical overlapping resource structures or payloads are rejected.\"]},\"confidence\":\"observed\",\"authority\":\"shipped-artifact\",\"environment\":null,\"limitations\":[\"Static PE32/PE32+ type/name/language resource inventory; payloads other than RT_GROUP_ICON remain opaque.\",\"Icon candidates are resource-table relationships. Language fallback, image decoding and actual shell/window loading are not observed.\",\"Exact shared byte ranges are retained; non-identical overlapping resource structures or payloads are rejected.\"],\"relationship_coverage\":null,\"locations\":[{\"kind\":\"artifact-path\",\"path\":\"D:/projects/timeline/.tools/reference/{code_GetVST3Dir_64}/ShaperBox 3.vst3\"}],\"evidence_links\":[]}"
+    }
+  ],
+  "structuredContent": {
+    "evidence_id": "ev_6356adef722590e69411750430c327c914d6f42a4088acb42d399408323db94e",
+    "subject": {
+      "name": "ShaperBox 3.vst3",
+      "digest": {
+        "sha256": "1f499d9a0e3080cc2ebbabab02c93e1e0250ae9b652650632019dacfccfa5254"
+      },
+      "local_path": "D:/projects/timeline/.tools/reference/{code_GetVST3Dir_64}/ShaperBox 3.vst3",
+      "format": "pe",
+      "architecture": "x86_64"
+    },
+    "provider": {
+      "id": "rea-pe-resources",
+      "name": "REA PE resource parser",
+      "version": "1"
+    },
+    "analysis_profile": null,
+    "predicate_type": "rea.analysis",
+    "operation": "inspect_pe_resources",
+    "parameters": {
+      "path": "D:/projects/timeline/.tools/reference/{code_GetVST3Dir_64}/ShaperBox 3.vst3",
+      "max_file_bytes": 67108864,
+      "max_entries": 16384
+    },
+    "raw_result": null,
+    "normalized_result": {
+      "artifact": {
+        "path": "D:/projects/timeline/.tools/reference/{code_GetVST3Dir_64}/ShaperBox 3.vst3",
+        "sha256": "1f499d9a0e3080cc2ebbabab02c93e1e0250ae9b652650632019dacfccfa5254",
+        "bytes": 18935296
+      },
+      "format": "pe32-plus",
+      "machine": 34404,
+      "directory": {
+        "rva": 19013632,
+        "location": {
+          "offset": 18816000,
+          "bytes": 1360
+        },
+        "data_directory_location": {
+          "offset": 432,
+          "bytes": 8
+        }
+      },
+      "directories": [
+        {
+          "location": {
+            "offset": 18816000,
+            "bytes": 32
+          },
+          "characteristics": 0,
+          "timestamp": 0,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 2
+        },
+        {
+          "location": {
+            "offset": 18816032,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 0,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 18816080,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 0,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 18816056,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 0,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 18816104,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 0,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        }
+      ],
+      "resources": [
+        {
+          "index": 0,
+          "type": {
+            "kind": "id",
+            "id": 16
+          },
+          "name": {
+            "kind": "id",
+            "id": 1
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 18816016,
+              "bytes": 8
+            },
+            {
+              "offset": 18816048,
+              "bytes": 8
+            },
+            {
+              "offset": 18816096,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 18816128,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 19013792,
+            "location": {
+              "offset": 18816160,
+              "bytes": 556
+            },
+            "sha256": "6fbe2e4a2a1d67554cbab930c4c697782413aaf1a19e89ef18926ff727e77b74"
+          }
+        },
+        {
+          "index": 1,
+          "type": {
+            "kind": "id",
+            "id": 24
+          },
+          "name": {
+            "kind": "id",
+            "id": 2
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 18816024,
+              "bytes": 8
+            },
+            {
+              "offset": 18816072,
+              "bytes": 8
+            },
+            {
+              "offset": 18816120,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 18816144,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 19014352,
+            "location": {
+              "offset": 18816720,
+              "bytes": 638
+            },
+            "sha256": "f2ce5243294032974bd1a1b5ff9f2f3b1b29e957c59ec6e26caca48745552d76"
+          }
+        }
+      ],
+      "icon_groups": [],
+      "coverage": {
+        "status": "complete",
+        "examined_entries": 6,
+        "resources": 2
+      },
+      "limitations": [
+        "Static PE32/PE32+ type/name/language resource inventory; payloads other than RT_GROUP_ICON remain opaque.",
+        "Icon candidates are resource-table relationships. Language fallback, image decoding and actual shell/window loading are not observed.",
+        "Exact shared byte ranges are retained; non-identical overlapping resource structures or payloads are rejected."
+      ]
+    },
+    "confidence": "observed",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Static PE32/PE32+ type/name/language resource inventory; payloads other than RT_GROUP_ICON remain opaque.",
+      "Icon candidates are resource-table relationships. Language fallback, image decoding and actual shell/window loading are not observed.",
+      "Exact shared byte ranges are retained; non-identical overlapping resource structures or payloads are rejected."
+    ],
+    "relationship_coverage": null,
+    "locations": [
+      {
+        "kind": "artifact-path",
+        "path": "D:/projects/timeline/.tools/reference/{code_GetVST3Dir_64}/ShaperBox 3.vst3"
+      }
+    ],
+    "evidence_links": []
+  }
+}

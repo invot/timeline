@@ -1,0 +1,103 @@
+name: Windows build
+
+# Builds the VST3 + standalone with MSVC and packages them into a Windows
+# installer on every push. Download the results from the workflow run's
+# Artifacts section.
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 60
+    env:
+      JUCE_VERSION: 8.0.6
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read project version
+        id: version
+        shell: pwsh
+        run: |
+          $match = Select-String -Path CMakeLists.txt -Pattern 'project\s*\(.*VERSION\s+([0-9]+\.[0-9]+\.[0-9]+)' |
+            Select-Object -First 1
+          if (-not $match) { throw 'No project version found in CMakeLists.txt' }
+          "value=$($match.Matches[0].Groups[1].Value)" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+
+      - name: Fetch JUCE
+        shell: pwsh
+        run: |
+          $juce = Join-Path $env:RUNNER_TEMP 'JUCE'
+          git clone --depth 1 --branch $env:JUCE_VERSION https://github.com/juce-framework/JUCE.git $juce
+          "JUCE_DIR=$juce" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Configure
+        shell: pwsh
+        run: |
+          cmake -S . -B build -G "Visual Studio 17 2022" -A x64 `
+            "-DTIMELINE_JUCE_DIR=$env:JUCE_DIR" `
+            -DCMAKE_MSVC_RUNTIME_LIBRARY=MultiThreaded
+          if ($LASTEXITCODE -ne 0) { throw "Configure failed ($LASTEXITCODE)" }
+
+      - name: Build
+        shell: pwsh
+        run: |
+          cmake --build build --config Release --parallel
+          if ($LASTEXITCODE -ne 0) { throw "Build failed ($LASTEXITCODE)" }
+
+      - name: Stage binaries
+        shell: pwsh
+        run: |
+          $stage = 'dist/stage'
+          New-Item -ItemType Directory -Force -Path "$stage/Standalone", "$stage/VST3" | Out-Null
+          Copy-Item 'build/Timeline_artefacts/Release/Standalone/timeline.exe' "$stage/Standalone/"
+          Copy-Item 'build/Timeline_artefacts/Release/VST3/timeline.vst3' "$stage/VST3/" -Recurse
+
+      - name: Find Inno Setup
+        shell: pwsh
+        run: |
+          $candidates = @(
+            'C:\Program Files (x86)\Inno Setup 6\ISCC.exe',
+            'C:\Program Files\Inno Setup 6\ISCC.exe'
+          )
+          $iscc = $candidates | Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (-not $iscc) {
+            Write-Host 'Inno Setup not on the image, installing it with Chocolatey'
+            choco install innosetup --yes --no-progress
+            $iscc = $candidates | Where-Object { Test-Path $_ } | Select-Object -First 1
+          }
+          if (-not $iscc) { throw 'ISCC.exe not found' }
+          "ISCC=$iscc" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Build installer
+        shell: pwsh
+        run: |
+          & $env:ISCC "/DMyAppVersion=${{ steps.version.outputs.value }}" 'installer\timeline.iss'
+          if ($LASTEXITCODE -ne 0) { throw "Installer build failed ($LASTEXITCODE)" }
+
+      - name: Zip VST3
+        shell: pwsh
+        run: |
+          $version = '${{ steps.version.outputs.value }}'
+          Compress-Archive -Path 'dist/stage/VST3/timeline.vst3' `
+            -DestinationPath "dist/timeline-$version-vst3-windows-x64.zip"
+
+      - name: Upload installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: timeline-${{ steps.version.outputs.value }}-windows-x64-installer
+          path: dist/*-setup.exe
+          if-no-files-found: error
+
+      - name: Upload VST3
+        uses: actions/upload-artifact@v4
+        with:
+          name: timeline-${{ steps.version.outputs.value }}-windows-x64-vst3
+          path: dist/*-vst3-windows-x64.zip
+          if-no-files-found: error

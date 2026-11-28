@@ -1,0 +1,136 @@
+{
+  "path": ".tools\\reference\\{code_GetVST3Dir_64}\\ShaperBox 3.vst3",
+  "sha256": "1f499d9a0e3080cc2ebbabab02c93e1e0250ae9b652650632019dacfccfa5254",
+  "method": "Read-only printable ASCII spans of at least 5 bytes; bounded selected matches. Names are feature candidates, not execution evidence.",
+  "findings": [
+    {
+      "query": "TimeBandState",
+      "matches": [
+        {
+          "file_offset": "0x7b6648",
+          "text": "TimeBandState"
+        }
+      ]
+    },
+    {
+      "query": "time_repeat_2.wave",
+      "matches": [
+        {
+          "file_offset": "0x7e4fc0",
+          "text": "time_repeat_2.wave"
+        }
+      ]
+    },
+    {
+      "query": "time_reverse.wave",
+      "matches": [
+        {
+          "file_offset": "0x7e50e0",
+          "text": "time_reverse.wave"
+        }
+      ]
+    },
+    {
+      "query": "time_tapestop_1.wave",
+      "matches": [
+        {
+          "file_offset": "0x7e53f0",
+          "text": "time_tapestop_1.wave"
+        }
+      ]
+    },
+    {
+      "query": "time_scratch_simple.wave",
+      "matches": [
+        {
+          "file_offset": "0x7e5250",
+          "text": "time_scratch_simple.wave"
+        }
+      ]
+    },
+    {
+      "query": "TimeShaperProcessor",
+      "matches": [
+        {
+          "file_offset": "0x10f60d0",
+          "text": ".?AV<lambda_1>@?1??getShaperConfig@TimeShaperProcessor@@SAAEBUShaperConfig@@XZ@"
+        },
+        {
+          "file_offset": "0x10f62b0",
+          "text": ".?AV<lambda_2>@?1??getShaperConfig@TimeShaperProcessor@@SAAEBUShaperConfig@@XZ@"
+        },
+        {
+          "file_offset": "0x10f6310",
+          "text": ".?AV<lambda_3>@?1??getShaperConfig@TimeShaperProcessor@@SAAEBUShaperConfig@@XZ@"
+        },
+        {
+          "file_offset": "0x116e2d0",
+          "text": ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??getShaperConfig@TimeShaperProcessor@@SAAEBUShaperConfig@@XZ@XAEAUShaperParameterCreator@@@std@@"
+        }
+      ]
+    },
+    {
+      "query": "TimeShaperModulation",
+      "matches": [
+        {
+          "file_offset": "0x10f6130",
+          "text": ".?AV?$function@$$A6AAEAUTimeShaperModulation@@W4Band@Defs@@@Z@std@@"
+        },
+        {
+          "file_offset": "0x10f6190",
+          "text": ".?AV<lambda_1>@?1???$asReferencePerBandProvider@UTimeShaperModulation@@@@YA?AV?$function@$$A6AAEAUTimeShaperModulation@@W4Band@Defs@@@Z@std@@AEBU?$EnumArray@V?$unique_ptr@UTimeShaperModulation@@U?$default_delete@UTimeShaperModulation@@@std@@@std@@W4Band@Defs@@@@@Z@"
+        },
+        {
+          "file_offset": "0x116e4c0",
+          "text": ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?1???$asReferencePerBandProvider@UTimeShaperModulation@@@@YA?AV?$function@$$A6AAEAUTimeShaperModulation@@W4Band@Defs@@@Z@std@@AEBU?$EnumArray@V?$unique_ptr@UTimeShaperModulation@@U?$default_delete@UTimeShaperModulation@@@std@@@std@@W4Band@Defs@@@@@Z@AEAUTimeShaperModulation@@W4Band@Defs@@@std@@"
+        },
+        {
+          "file_offset": "0x116e650",
+          "text": ".?AV?$_Func_base@AEAUTimeShaperModulation@@W4Band@Defs@@@std@@"
+        }
+      ]
+    },
+    {
+      "query": "TimeMaxOffset",
+      "matches": [
+        {
+          "file_offset": "0x10dd6d0",
+          "text": ".?AV<lambda_82_>@?0???0?$ProjectionTypeDescriptor@U?$SimpleStateModel@W4TimeMaxOffset@Defs@@@@H@@QEAA@AEBUTypeDescriptor@@V?$function@$$A6AXPEAU?$SimpleStateModel@W4TimeMaxOffset@Defs@@@@PEAH@Z@std@@V?$function@$$A6AXPEAHPEAU?$SimpleStateModel@W4TimeMaxOffset@Defs@@@@@Z@4@@Z@"
+        },
+        {
+          "file_offset": "0x10dd800",
+          "text": ".?AV<lambda_83_>@?0???0?$ProjectionTypeDescriptor@U?$SimpleStateModel@W4TimeMaxOffset@Defs@@@@H@@QEAA@AEBUTypeDescriptor@@V?$function@$$A6AXPEAU?$SimpleStateModel@W4TimeMaxOffset@Defs@@@@PEAH@Z@std@@V?$function@$$A6AXPEAHPEAU?$SimpleStateModel@W4TimeMaxOffset@Defs@@@@@Z@4@@Z@"
+        },
+        {
+          "file_offset": "0x10dd930",
+          "text": ".P6AXPEAHPEAU?$SimpleStateModel@W4TimeMaxOffset@Defs@@@@@Z"
+        },
+        {
+          "file_offset": "0x10dd980",
+          "text": ".P6AXPEAU?$SimpleStateModel@W4TimeMaxOffset@Defs@@@@PEAH@Z"
+        }
+      ]
+    },
+    {
+      "query": "TimeStepMode",
+      "matches": [
+        {
+          "file_offset": "0x7dd340",
+          "text": "shaperBoxTimeStepMode"
+        },
+        {
+          "file_offset": "0x10dd9d0",
+          "text": ".?AV<lambda_84_>@?0???0?$ProjectionTypeDescriptor@U?$SimpleStateModel@W4TimeStepMode@Defs@@@@H@@QEAA@AEBUTypeDescriptor@@V?$function@$$A6AXPEAU?$SimpleStateModel@W4TimeStepMode@Defs@@@@PEAH@Z@std@@V?$function@$$A6AXPEAHPEAU?$SimpleStateModel@W4TimeStepMode@Defs@@@@@Z@4@@Z@"
+        },
+        {
+          "file_offset": "0x10ddb00",
+          "text": ".?AV<lambda_85_>@?0???0?$ProjectionTypeDescriptor@U?$SimpleStateModel@W4TimeStepMode@Defs@@@@H@@QEAA@AEBUTypeDescriptor@@V?$function@$$A6AXPEAU?$SimpleStateModel@W4TimeStepMode@Defs@@@@PEAH@Z@std@@V?$function@$$A6AXPEAHPEAU?$SimpleStateModel@W4TimeStepMode@Defs@@@@@Z@4@@Z@"
+        },
+        {
+          "file_offset": "0x10ddc30",
+          "text": ".P6AXPEAHPEAU?$SimpleStateModel@W4TimeStepMode@Defs@@@@@Z"
+        }
+      ]
+    }
+  ]
+}

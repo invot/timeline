@@ -1,0 +1,2087 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"evidence_id\":\"ev_12590b27eaee410b8ad594b9573af6be733af1d9a8028c2b06956f93f9c1e20e\",\"subject\":{\"name\":\"Cableguys - ShaperBox 3.6.3 Demo Setup.exe\",\"digest\":{\"sha256\":\"33993d6dfb5830155a3c55ef5e9396e5425cab7d265a50159f620c8a43a003b0\"},\"local_path\":\"C:/Users/invot/OneDrive/Desktop/Cableguys - ShaperBox 3.6.3 Demo Setup.exe\",\"format\":\"pe\",\"architecture\":\"x86\"},\"provider\":{\"id\":\"rea-pe-resources\",\"name\":\"REA PE resource parser\",\"version\":\"1\"},\"analysis_profile\":null,\"predicate_type\":\"rea.analysis\",\"operation\":\"inspect_pe_resources\",\"parameters\":{\"path\":\"C:/Users/invot/OneDrive/Desktop/Cableguys - ShaperBox 3.6.3 Demo Setup.exe\",\"max_file_bytes\":536870912,\"max_entries\":16384},\"raw_result\":null,\"normalized_result\":{\"artifact\":{\"path\":\"C:/Users/invot/OneDrive/Desktop/Cableguys - ShaperBox 3.6.3 Demo Setup.exe\",\"sha256\":\"33993d6dfb5830155a3c55ef5e9396e5425cab7d265a50159f620c8a43a003b0\",\"bytes\":30844576},\"format\":\"pe32\",\"machine\":332,\"directory\":{\"rva\":831488,\"location\":{\"offset\":776192,\"bytes\":69632},\"data_directory_location\":{\"offset\":392,\"bytes\":8}},\"directories\":[{\"location\":{\"offset\":776192,\"bytes\":64},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":6},{\"location\":{\"offset\":776256,\"bytes\":120},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":13},{\"location\":{\"offset\":776592,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776616,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776640,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776664,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776688,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776712,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776736,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776760,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776784,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776808,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776832,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776856,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776880,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776376,\"bytes\":104},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":11},{\"location\":{\"offset\":776904,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776928,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776952,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776976,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":777000,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":777024,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":777048,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":777072,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":777096,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":777120,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":777144,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776480,\"bytes\":40},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":2,\"id_entries\":1},{\"location\":{\"offset\":777168,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":777192,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":777216,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776520,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":1,\"id_entries\":0},{\"location\":{\"offset\":777240,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776544,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":777264,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":776568,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1},{\"location\":{\"offset\":777288,\"bytes\":24},\"characteristics\":0,\"timestamp\":1491880794,\"major_version\":0,\"minor_version\":0,\"named_entries\":0,\"id_entries\":1}],\"resources\":[{\"index\":0,\"type\":{\"kind\":\"id\",\"id\":3},\"name\":{\"kind\":\"id\",\"id\":1},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776208,\"bytes\":8},{\"offset\":776272,\"bytes\":8},{\"offset\":776608,\"bytes\":8}],\"data_entry_location\":{\"offset\":777312,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":833144,\"location\":{\"offset\":777848,\"bytes\":2664},\"sha256\":\"dadedca04ae6f15e735054a8844a0bb8c303e28e6a20a7b54393218ac9dac901\"}},{\"index\":1,\"type\":{\"kind\":\"id\",\"id\":3},\"name\":{\"kind\":\"id\",\"id\":2},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776208,\"bytes\":8},{\"offset\":776280,\"bytes\":8},{\"offset\":776632,\"bytes\":8}],\"data_entry_location\":{\"offset\":777328,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":835808,\"location\":{\"offset\":780512,\"bytes\":1640},\"sha256\":\"49e1fd7235582a5fcda21ad7019a28f07be0bf5758e58ce433622ad2c186890f\"}},{\"index\":2,\"type\":{\"kind\":\"id\",\"id\":3},\"name\":{\"kind\":\"id\",\"id\":3},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776208,\"bytes\":8},{\"offset\":776288,\"bytes\":8},{\"offset\":776656,\"bytes\":8}],\"data_entry_location\":{\"offset\":777344,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":837448,\"location\":{\"offset\":782152,\"bytes\":744},\"sha256\":\"aaa0ec91899e3916e363e4670f8073cdd5de32024c330183e3e06a5c402ee7ae\"}},{\"index\":3,\"type\":{\"kind\":\"id\",\"id\":3},\"name\":{\"kind\":\"id\",\"id\":4},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776208,\"bytes\":8},{\"offset\":776296,\"bytes\":8},{\"offset\":776680,\"bytes\":8}],\"data_entry_location\":{\"offset\":777360,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":838192,\"location\":{\"offset\":782896,\"bytes\":296},\"sha256\":\"029b2163ec401f4b713e6870760f636551fab3fa800dbb940d4b0c547a922072\"}},{\"index\":4,\"type\":{\"kind\":\"id\",\"id\":3},\"name\":{\"kind\":\"id\",\"id\":5},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776208,\"bytes\":8},{\"offset\":776304,\"bytes\":8},{\"offset\":776704,\"bytes\":8}],\"data_entry_location\":{\"offset\":777376,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":838488,\"location\":{\"offset\":783192,\"bytes\":5672},\"sha256\":\"5426a3cf123eedfefc4fc0e764de1bd8c8f69edf6e0c68af1984438b28074de3\"}},{\"index\":5,\"type\":{\"kind\":\"id\",\"id\":3},\"name\":{\"kind\":\"id\",\"id\":6},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776208,\"bytes\":8},{\"offset\":776312,\"bytes\":8},{\"offset\":776728,\"bytes\":8}],\"data_entry_location\":{\"offset\":777392,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":844160,\"location\":{\"offset\":788864,\"bytes\":3752},\"sha256\":\"aaa4217a07f23dc3124979542a8e1105ae36b6bd6e2951fd33e37fb66bfa6e97\"}},{\"index\":6,\"type\":{\"kind\":\"id\",\"id\":3},\"name\":{\"kind\":\"id\",\"id\":7},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776208,\"bytes\":8},{\"offset\":776320,\"bytes\":8},{\"offset\":776752,\"bytes\":8}],\"data_entry_location\":{\"offset\":777408,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":847912,\"location\":{\"offset\":792616,\"bytes\":2216},\"sha256\":\"eab50ea5ff7abfa5e9c64cc691ea9cce1cac6d3a913a599902f486a05ce951e6\"}},{\"index\":7,\"type\":{\"kind\":\"id\",\"id\":3},\"name\":{\"kind\":\"id\",\"id\":8},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776208,\"bytes\":8},{\"offset\":776328,\"bytes\":8},{\"offset\":776776,\"bytes\":8}],\"data_entry_location\":{\"offset\":777424,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":850128,\"location\":{\"offset\":794832,\"bytes\":1384},\"sha256\":\"37265ae581f5649902228e063059ee88f390f5b67176020840d586a5cd55bd24\"}},{\"index\":8,\"type\":{\"kind\":\"id\",\"id\":3},\"name\":{\"kind\":\"id\",\"id\":9},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776208,\"bytes\":8},{\"offset\":776336,\"bytes\":8},{\"offset\":776800,\"bytes\":8}],\"data_entry_location\":{\"offset\":777440,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":851512,\"location\":{\"offset\":796216,\"bytes\":4837},\"sha256\":\"463eae02434b126bc01fc4aa5b1efd88fcb53313b05d180a199bfe064273cefd\"}},{\"index\":9,\"type\":{\"kind\":\"id\",\"id\":3},\"name\":{\"kind\":\"id\",\"id\":10},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776208,\"bytes\":8},{\"offset\":776344,\"bytes\":8},{\"offset\":776824,\"bytes\":8}],\"data_entry_location\":{\"offset\":777456,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":856352,\"location\":{\"offset\":801056,\"bytes\":16936},\"sha256\":\"83e1da080a4c85ba6c53a8b73a88a43bda96f0af2f63565aeacc8020c57fb711\"}},{\"index\":10,\"type\":{\"kind\":\"id\",\"id\":3},\"name\":{\"kind\":\"id\",\"id\":11},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776208,\"bytes\":8},{\"offset\":776352,\"bytes\":8},{\"offset\":776848,\"bytes\":8}],\"data_entry_location\":{\"offset\":777472,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":873288,\"location\":{\"offset\":817992,\"bytes\":9640},\"sha256\":\"1b9e2b76fb8a6306d71a58e8277e61cf775b329f259833b48539dabc55564dde\"}},{\"index\":11,\"type\":{\"kind\":\"id\",\"id\":3},\"name\":{\"kind\":\"id\",\"id\":12},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776208,\"bytes\":8},{\"offset\":776360,\"bytes\":8},{\"offset\":776872,\"bytes\":8}],\"data_entry_location\":{\"offset\":777488,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":882928,\"location\":{\"offset\":827632,\"bytes\":4264},\"sha256\":\"e1cdcfc343bd2be7111edf269de89a61f6bed13a5780a79fec57110350d2b175\"}},{\"index\":12,\"type\":{\"kind\":\"id\",\"id\":3},\"name\":{\"kind\":\"id\",\"id\":13},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776208,\"bytes\":8},{\"offset\":776368,\"bytes\":8},{\"offset\":776896,\"bytes\":8}],\"data_entry_location\":{\"offset\":777504,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":887192,\"location\":{\"offset\":831896,\"bytes\":1128},\"sha256\":\"c98be6a1843a183920435a4ebcfcd9e8b1595b05aa7eb74e646fde7e2a22145b\"}},{\"index\":13,\"type\":{\"kind\":\"id\",\"id\":6},\"name\":{\"kind\":\"id\",\"id\":4086},\"language\":{\"kind\":\"id\",\"id\":0},\"entry_locations\":[{\"offset\":776216,\"bytes\":8},{\"offset\":776392,\"bytes\":8},{\"offset\":776920,\"bytes\":8}],\"data_entry_location\":{\"offset\":777520,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":888320,\"location\":{\"offset\":833024,\"bytes\":1016},\"sha256\":\"6bb30c8a1df395a8e73321f5feb010ad66b1440f85df19b0b66611d8c029730a\"}},{\"index\":14,\"type\":{\"kind\":\"id\",\"id\":6},\"name\":{\"kind\":\"id\",\"id\":4087},\"language\":{\"kind\":\"id\",\"id\":0},\"entry_locations\":[{\"offset\":776216,\"bytes\":8},{\"offset\":776400,\"bytes\":8},{\"offset\":776944,\"bytes\":8}],\"data_entry_location\":{\"offset\":777536,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":889336,\"location\":{\"offset\":834040,\"bytes\":732},\"sha256\":\"91a2703df665f2d3201c6a5071fafb0b9aef1f7cf2ee36c53ba1d463251b1d90\"}},{\"index\":15,\"type\":{\"kind\":\"id\",\"id\":6},\"name\":{\"kind\":\"id\",\"id\":4088},\"language\":{\"kind\":\"id\",\"id\":0},\"entry_locations\":[{\"offset\":776216,\"bytes\":8},{\"offset\":776408,\"bytes\":8},{\"offset\":776968,\"bytes\":8}],\"data_entry_location\":{\"offset\":777552,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":890068,\"location\":{\"offset\":834772,\"bytes\":1072},\"sha256\":\"a33f03dda00385bdf0b927b77ab2d02256f5dbb3d1e973a4bacd49a8e835d497\"}},{\"index\":16,\"type\":{\"kind\":\"id\",\"id\":6},\"name\":{\"kind\":\"id\",\"id\":4089},\"language\":{\"kind\":\"id\",\"id\":0},\"entry_locations\":[{\"offset\":776216,\"bytes\":8},{\"offset\":776416,\"bytes\":8},{\"offset\":776992,\"bytes\":8}],\"data_entry_location\":{\"offset\":777568,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":891140,\"location\":{\"offset\":835844,\"bytes\":1100},\"sha256\":\"86c9c0f8051440577615ce48dea198071272529bb7202e1be19cd89b54a41501\"}},{\"index\":17,\"type\":{\"kind\":\"id\",\"id\":6},\"name\":{\"kind\":\"id\",\"id\":4090},\"language\":{\"kind\":\"id\",\"id\":0},\"entry_locations\":[{\"offset\":776216,\"bytes\":8},{\"offset\":776424,\"bytes\":8},{\"offset\":777016,\"bytes\":8}],\"data_entry_location\":{\"offset\":777584,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":892240,\"location\":{\"offset\":836944,\"bytes\":724},\"sha256\":\"51209c8034cd5c2127a7b877a3280699d6bad965bcc102e830420c836f535c97\"}},{\"index\":18,\"type\":{\"kind\":\"id\",\"id\":6},\"name\":{\"kind\":\"id\",\"id\":4091},\"language\":{\"kind\":\"id\",\"id\":0},\"entry_locations\":[{\"offset\":776216,\"bytes\":8},{\"offset\":776432,\"bytes\":8},{\"offset\":777040,\"bytes\":8}],\"data_entry_location\":{\"offset\":777600,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":892964,\"location\":{\"offset\":837668,\"bytes\":184},\"sha256\":\"22296669c2c50d3fdfee9de9f7730d0a5cc498b7cc54cd2aa8ded74d7e69f654\"}},{\"index\":19,\"type\":{\"kind\":\"id\",\"id\":6},\"name\":{\"kind\":\"id\",\"id\":4092},\"language\":{\"kind\":\"id\",\"id\":0},\"entry_locations\":[{\"offset\":776216,\"bytes\":8},{\"offset\":776440,\"bytes\":8},{\"offset\":777064,\"bytes\":8}],\"data_entry_location\":{\"offset\":777616,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":893148,\"location\":{\"offset\":837852,\"bytes\":156},\"sha256\":\"3c45c82b39b3c90c9c22342a8f6be98073faf1dcd26dbc578b3a6fa9a499cb46\"}},{\"index\":20,\"type\":{\"kind\":\"id\",\"id\":6},\"name\":{\"kind\":\"id\",\"id\":4093},\"language\":{\"kind\":\"id\",\"id\":0},\"entry_locations\":[{\"offset\":776216,\"bytes\":8},{\"offset\":776448,\"bytes\":8},{\"offset\":777088,\"bytes\":8}],\"data_entry_location\":{\"offset\":777632,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":893304,\"location\":{\"offset\":838008,\"bytes\":884},\"sha256\":\"2e6d8102640132ccabd2fa3c3a61c77c2b41a80d7f60013cf7149819c2b5c9d2\"}},{\"index\":21,\"type\":{\"kind\":\"id\",\"id\":6},\"name\":{\"kind\":\"id\",\"id\":4094},\"language\":{\"kind\":\"id\",\"id\":0},\"entry_locations\":[{\"offset\":776216,\"bytes\":8},{\"offset\":776456,\"bytes\":8},{\"offset\":777112,\"bytes\":8}],\"data_entry_location\":{\"offset\":777648,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":894188,\"location\":{\"offset\":838892,\"bytes\":920},\"sha256\":\"b33f156b0a8ce96c7182dfb6afa9f6a7020433a6e16ca21f6092ba03695bdd12\"}},{\"index\":22,\"type\":{\"kind\":\"id\",\"id\":6},\"name\":{\"kind\":\"id\",\"id\":4095},\"language\":{\"kind\":\"id\",\"id\":0},\"entry_locations\":[{\"offset\":776216,\"bytes\":8},{\"offset\":776464,\"bytes\":8},{\"offset\":777136,\"bytes\":8}],\"data_entry_location\":{\"offset\":777664,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":895108,\"location\":{\"offset\":839812,\"bytes\":872},\"sha256\":\"734b698aafc2cfabfd0750c88498022d650f6ee025250dc8795de56a6e122445\"}},{\"index\":23,\"type\":{\"kind\":\"id\",\"id\":6},\"name\":{\"kind\":\"id\",\"id\":4096},\"language\":{\"kind\":\"id\",\"id\":0},\"entry_locations\":[{\"offset\":776216,\"bytes\":8},{\"offset\":776472,\"bytes\":8},{\"offset\":777160,\"bytes\":8}],\"data_entry_location\":{\"offset\":777680,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":895980,\"location\":{\"offset\":840684,\"bytes\":676},\"sha256\":\"351e7d3c756242cde2e4a2bef16d636d5e073e0cf3e9cfa2b1da1efccd7806ae\"}},{\"index\":24,\"type\":{\"kind\":\"id\",\"id\":10},\"name\":{\"kind\":\"name\",\"name\":\"DVCLAL\",\"utf16le_hex\":\"4400560043004c0041004c00\",\"location\":{\"offset\":777792,\"bytes\":14}},\"language\":{\"kind\":\"id\",\"id\":0},\"entry_locations\":[{\"offset\":776224,\"bytes\":8},{\"offset\":776496,\"bytes\":8},{\"offset\":777184,\"bytes\":8}],\"data_entry_location\":{\"offset\":777696,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":896656,\"location\":{\"offset\":841360,\"bytes\":16},\"sha256\":\"10ca7c7ba673f29383bc50d1becb5fbeddddecaa6109de088da9a94c74d4f1c4\"}},{\"index\":25,\"type\":{\"kind\":\"id\",\"id\":10},\"name\":{\"kind\":\"name\",\"name\":\"PACKAGEINFO\",\"utf16le_hex\":\"5000410043004b0041004700450049004e0046004f00\",\"location\":{\"offset\":777806,\"bytes\":24}},\"language\":{\"kind\":\"id\",\"id\":0},\"entry_locations\":[{\"offset\":776224,\"bytes\":8},{\"offset\":776504,\"bytes\":8},{\"offset\":777208,\"bytes\":8}],\"data_entry_location\":{\"offset\":777712,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":896672,\"location\":{\"offset\":841376,\"bytes\":784},\"sha256\":\"dfce236a2088f4fc6942fc74d8529e9285da32eddeecd9143c799861645ccfce\"}},{\"index\":26,\"type\":{\"kind\":\"id\",\"id\":10},\"name\":{\"kind\":\"id\",\"id\":11111},\"language\":{\"kind\":\"id\",\"id\":0},\"entry_locations\":[{\"offset\":776224,\"bytes\":8},{\"offset\":776512,\"bytes\":8},{\"offset\":777232,\"bytes\":8}],\"data_entry_location\":{\"offset\":777728,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":897456,\"location\":{\"offset\":842160,\"bytes\":44},\"sha256\":\"5b47276a8c54c6b5d444986e53f9f064f5a6948b0ce17fc2aa28136f22280105\"}},{\"index\":27,\"type\":{\"kind\":\"id\",\"id\":14},\"name\":{\"kind\":\"name\",\"name\":\"MAINICON\",\"utf16le_hex\":\"4d00410049004e00490043004f004e00\",\"location\":{\"offset\":777830,\"bytes\":18}},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776232,\"bytes\":8},{\"offset\":776536,\"bytes\":8},{\"offset\":777256,\"bytes\":8}],\"data_entry_location\":{\"offset\":777744,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":897500,\"location\":{\"offset\":842204,\"bytes\":188},\"sha256\":\"81341db39d8fdec0bd34960423a41a5e2ba5c5830b957f070d1563580b52011b\"}},{\"index\":28,\"type\":{\"kind\":\"id\",\"id\":16},\"name\":{\"kind\":\"id\",\"id\":1},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776240,\"bytes\":8},{\"offset\":776560,\"bytes\":8},{\"offset\":777280,\"bytes\":8}],\"data_entry_location\":{\"offset\":777760,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":897688,\"location\":{\"offset\":842392,\"bytes\":1412},\"sha256\":\"5b7a8d544a8758de1d101108a87c922fce372a16ac53097a83f40d1dc7e938f5\"}},{\"index\":29,\"type\":{\"kind\":\"id\",\"id\":24},\"name\":{\"kind\":\"id\",\"id\":1},\"language\":{\"kind\":\"id\",\"id\":1033},\"entry_locations\":[{\"offset\":776248,\"bytes\":8},{\"offset\":776584,\"bytes\":8},{\"offset\":777304,\"bytes\":8}],\"data_entry_location\":{\"offset\":777776,\"bytes\":16},\"code_page\":0,\"reserved\":0,\"payload\":{\"rva\":899100,\"location\":{\"offset\":843804,\"bytes\":1960},\"sha256\":\"75bb01fe4bafdef22d879aaea5b85d1165a30ec0e558536e1b4c6002c4730d5d\"}}],\"icon_groups\":[{\"resource_index\":27,\"images\":[{\"location\":{\"offset\":842210,\"bytes\":14},\"width\":64,\"height\":64,\"color_count\":16,\"reserved\":0,\"planes\":1,\"bit_count\":4,\"declared_bytes\":2664,\"resource_id\":1,\"candidate_resource_indices\":[0],\"same_language_resource_index\":0,\"size_matches\":true},{\"location\":{\"offset\":842224,\"bytes\":14},\"width\":48,\"height\":48,\"color_count\":16,\"reserved\":0,\"planes\":1,\"bit_count\":4,\"declared_bytes\":1640,\"resource_id\":2,\"candidate_resource_indices\":[1],\"same_language_resource_index\":1,\"size_matches\":true},{\"location\":{\"offset\":842238,\"bytes\":14},\"width\":32,\"height\":32,\"color_count\":16,\"reserved\":0,\"planes\":1,\"bit_count\":4,\"declared_bytes\":744,\"resource_id\":3,\"candidate_resource_indices\":[2],\"same_language_resource_index\":2,\"size_matches\":true},{\"location\":{\"offset\":842252,\"bytes\":14},\"width\":16,\"height\":16,\"color_count\":16,\"reserved\":0,\"planes\":1,\"bit_count\":4,\"declared_bytes\":296,\"resource_id\":4,\"candidate_resource_indices\":[3],\"same_language_resource_index\":3,\"size_matches\":true},{\"location\":{\"offset\":842266,\"bytes\":14},\"width\":64,\"height\":64,\"color_count\":0,\"reserved\":0,\"planes\":1,\"bit_count\":8,\"declared_bytes\":5672,\"resource_id\":5,\"candidate_resource_indices\":[4],\"same_language_resource_index\":4,\"size_matches\":true},{\"location\":{\"offset\":842280,\"bytes\":14},\"width\":48,\"height\":48,\"color_count\":0,\"reserved\":0,\"planes\":1,\"bit_count\":8,\"declared_bytes\":3752,\"resource_id\":6,\"candidate_resource_indices\":[5],\"same_language_resource_index\":5,\"size_matches\":true},{\"location\":{\"offset\":842294,\"bytes\":14},\"width\":32,\"height\":32,\"color_count\":0,\"reserved\":0,\"planes\":1,\"bit_count\":8,\"declared_bytes\":2216,\"resource_id\":7,\"candidate_resource_indices\":[6],\"same_language_resource_index\":6,\"size_matches\":true},{\"location\":{\"offset\":842308,\"bytes\":14},\"width\":16,\"height\":16,\"color_count\":0,\"reserved\":0,\"planes\":1,\"bit_count\":8,\"declared_bytes\":1384,\"resource_id\":8,\"candidate_resource_indices\":[7],\"same_language_resource_index\":7,\"size_matches\":true},{\"location\":{\"offset\":842322,\"bytes\":14},\"width\":0,\"height\":0,\"color_count\":0,\"reserved\":0,\"planes\":1,\"bit_count\":32,\"declared_bytes\":4837,\"resource_id\":9,\"candidate_resource_indices\":[8],\"same_language_resource_index\":8,\"size_matches\":true},{\"location\":{\"offset\":842336,\"bytes\":14},\"width\":64,\"height\":64,\"color_count\":0,\"reserved\":0,\"planes\":1,\"bit_count\":32,\"declared_bytes\":16936,\"resource_id\":10,\"candidate_resource_indices\":[9],\"same_language_resource_index\":9,\"size_matches\":true},{\"location\":{\"offset\":842350,\"bytes\":14},\"width\":48,\"height\":48,\"color_count\":0,\"reserved\":0,\"planes\":1,\"bit_count\":32,\"declared_bytes\":9640,\"resource_id\":11,\"candidate_resource_indices\":[10],\"same_language_resource_index\":10,\"size_matches\":true},{\"location\":{\"offset\":842364,\"bytes\":14},\"width\":32,\"height\":32,\"color_count\":0,\"reserved\":0,\"planes\":1,\"bit_count\":32,\"declared_bytes\":4264,\"resource_id\":12,\"candidate_resource_indices\":[11],\"same_language_resource_index\":11,\"size_matches\":true},{\"location\":{\"offset\":842378,\"bytes\":14},\"width\":16,\"height\":16,\"color_count\":0,\"reserved\":0,\"planes\":1,\"bit_count\":32,\"declared_bytes\":1128,\"resource_id\":13,\"candidate_resource_indices\":[12],\"same_language_resource_index\":12,\"size_matches\":true}]}],\"coverage\":{\"status\":\"complete\",\"examined_entries\":66,\"resources\":30},\"limitations\":[\"Static PE32/PE32+ type/name/language resource inventory; payloads other than RT_GROUP_ICON remain opaque.\",\"Icon candidates are resource-table relationships. Language fallback, image decoding and actual shell/window loading are not observed.\",\"Exact shared byte ranges are retained; non-identical overlapping resource structures or payloads are rejected.\"]},\"confidence\":\"observed\",\"authority\":\"shipped-artifact\",\"environment\":null,\"limitations\":[\"Static PE32/PE32+ type/name/language resource inventory; payloads other than RT_GROUP_ICON remain opaque.\",\"Icon candidates are resource-table relationships. Language fallback, image decoding and actual shell/window loading are not observed.\",\"Exact shared byte ranges are retained; non-identical overlapping resource structures or payloads are rejected.\"],\"relationship_coverage\":null,\"locations\":[{\"kind\":\"artifact-path\",\"path\":\"C:/Users/invot/OneDrive/Desktop/Cableguys - ShaperBox 3.6.3 Demo Setup.exe\"}],\"evidence_links\":[]}"
+    }
+  ],
+  "structuredContent": {
+    "evidence_id": "ev_12590b27eaee410b8ad594b9573af6be733af1d9a8028c2b06956f93f9c1e20e",
+    "subject": {
+      "name": "Cableguys - ShaperBox 3.6.3 Demo Setup.exe",
+      "digest": {
+        "sha256": "33993d6dfb5830155a3c55ef5e9396e5425cab7d265a50159f620c8a43a003b0"
+      },
+      "local_path": "C:/Users/invot/OneDrive/Desktop/Cableguys - ShaperBox 3.6.3 Demo Setup.exe",
+      "format": "pe",
+      "architecture": "x86"
+    },
+    "provider": {
+      "id": "rea-pe-resources",
+      "name": "REA PE resource parser",
+      "version": "1"
+    },
+    "analysis_profile": null,
+    "predicate_type": "rea.analysis",
+    "operation": "inspect_pe_resources",
+    "parameters": {
+      "path": "C:/Users/invot/OneDrive/Desktop/Cableguys - ShaperBox 3.6.3 Demo Setup.exe",
+      "max_file_bytes": 536870912,
+      "max_entries": 16384
+    },
+    "raw_result": null,
+    "normalized_result": {
+      "artifact": {
+        "path": "C:/Users/invot/OneDrive/Desktop/Cableguys - ShaperBox 3.6.3 Demo Setup.exe",
+        "sha256": "33993d6dfb5830155a3c55ef5e9396e5425cab7d265a50159f620c8a43a003b0",
+        "bytes": 30844576
+      },
+      "format": "pe32",
+      "machine": 332,
+      "directory": {
+        "rva": 831488,
+        "location": {
+          "offset": 776192,
+          "bytes": 69632
+        },
+        "data_directory_location": {
+          "offset": 392,
+          "bytes": 8
+        }
+      },
+      "directories": [
+        {
+          "location": {
+            "offset": 776192,
+            "bytes": 64
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 6
+        },
+        {
+          "location": {
+            "offset": 776256,
+            "bytes": 120
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 13
+        },
+        {
+          "location": {
+            "offset": 776592,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776616,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776640,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776664,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776688,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776712,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776736,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776760,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776784,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776808,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776832,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776856,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776880,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776376,
+            "bytes": 104
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 11
+        },
+        {
+          "location": {
+            "offset": 776904,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776928,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776952,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776976,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 777000,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 777024,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 777048,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 777072,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 777096,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 777120,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 777144,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776480,
+            "bytes": 40
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 2,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 777168,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 777192,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 777216,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776520,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 1,
+          "id_entries": 0
+        },
+        {
+          "location": {
+            "offset": 777240,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776544,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 777264,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 776568,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        },
+        {
+          "location": {
+            "offset": 777288,
+            "bytes": 24
+          },
+          "characteristics": 0,
+          "timestamp": 1491880794,
+          "major_version": 0,
+          "minor_version": 0,
+          "named_entries": 0,
+          "id_entries": 1
+        }
+      ],
+      "resources": [
+        {
+          "index": 0,
+          "type": {
+            "kind": "id",
+            "id": 3
+          },
+          "name": {
+            "kind": "id",
+            "id": 1
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776208,
+              "bytes": 8
+            },
+            {
+              "offset": 776272,
+              "bytes": 8
+            },
+            {
+              "offset": 776608,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777312,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 833144,
+            "location": {
+              "offset": 777848,
+              "bytes": 2664
+            },
+            "sha256": "dadedca04ae6f15e735054a8844a0bb8c303e28e6a20a7b54393218ac9dac901"
+          }
+        },
+        {
+          "index": 1,
+          "type": {
+            "kind": "id",
+            "id": 3
+          },
+          "name": {
+            "kind": "id",
+            "id": 2
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776208,
+              "bytes": 8
+            },
+            {
+              "offset": 776280,
+              "bytes": 8
+            },
+            {
+              "offset": 776632,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777328,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 835808,
+            "location": {
+              "offset": 780512,
+              "bytes": 1640
+            },
+            "sha256": "49e1fd7235582a5fcda21ad7019a28f07be0bf5758e58ce433622ad2c186890f"
+          }
+        },
+        {
+          "index": 2,
+          "type": {
+            "kind": "id",
+            "id": 3
+          },
+          "name": {
+            "kind": "id",
+            "id": 3
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776208,
+              "bytes": 8
+            },
+            {
+              "offset": 776288,
+              "bytes": 8
+            },
+            {
+              "offset": 776656,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777344,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 837448,
+            "location": {
+              "offset": 782152,
+              "bytes": 744
+            },
+            "sha256": "aaa0ec91899e3916e363e4670f8073cdd5de32024c330183e3e06a5c402ee7ae"
+          }
+        },
+        {
+          "index": 3,
+          "type": {
+            "kind": "id",
+            "id": 3
+          },
+          "name": {
+            "kind": "id",
+            "id": 4
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776208,
+              "bytes": 8
+            },
+            {
+              "offset": 776296,
+              "bytes": 8
+            },
+            {
+              "offset": 776680,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777360,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 838192,
+            "location": {
+              "offset": 782896,
+              "bytes": 296
+            },
+            "sha256": "029b2163ec401f4b713e6870760f636551fab3fa800dbb940d4b0c547a922072"
+          }
+        },
+        {
+          "index": 4,
+          "type": {
+            "kind": "id",
+            "id": 3
+          },
+          "name": {
+            "kind": "id",
+            "id": 5
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776208,
+              "bytes": 8
+            },
+            {
+              "offset": 776304,
+              "bytes": 8
+            },
+            {
+              "offset": 776704,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777376,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 838488,
+            "location": {
+              "offset": 783192,
+              "bytes": 5672
+            },
+            "sha256": "5426a3cf123eedfefc4fc0e764de1bd8c8f69edf6e0c68af1984438b28074de3"
+          }
+        },
+        {
+          "index": 5,
+          "type": {
+            "kind": "id",
+            "id": 3
+          },
+          "name": {
+            "kind": "id",
+            "id": 6
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776208,
+              "bytes": 8
+            },
+            {
+              "offset": 776312,
+              "bytes": 8
+            },
+            {
+              "offset": 776728,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777392,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 844160,
+            "location": {
+              "offset": 788864,
+              "bytes": 3752
+            },
+            "sha256": "aaa4217a07f23dc3124979542a8e1105ae36b6bd6e2951fd33e37fb66bfa6e97"
+          }
+        },
+        {
+          "index": 6,
+          "type": {
+            "kind": "id",
+            "id": 3
+          },
+          "name": {
+            "kind": "id",
+            "id": 7
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776208,
+              "bytes": 8
+            },
+            {
+              "offset": 776320,
+              "bytes": 8
+            },
+            {
+              "offset": 776752,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777408,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 847912,
+            "location": {
+              "offset": 792616,
+              "bytes": 2216
+            },
+            "sha256": "eab50ea5ff7abfa5e9c64cc691ea9cce1cac6d3a913a599902f486a05ce951e6"
+          }
+        },
+        {
+          "index": 7,
+          "type": {
+            "kind": "id",
+            "id": 3
+          },
+          "name": {
+            "kind": "id",
+            "id": 8
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776208,
+              "bytes": 8
+            },
+            {
+              "offset": 776328,
+              "bytes": 8
+            },
+            {
+              "offset": 776776,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777424,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 850128,
+            "location": {
+              "offset": 794832,
+              "bytes": 1384
+            },
+            "sha256": "37265ae581f5649902228e063059ee88f390f5b67176020840d586a5cd55bd24"
+          }
+        },
+        {
+          "index": 8,
+          "type": {
+            "kind": "id",
+            "id": 3
+          },
+          "name": {
+            "kind": "id",
+            "id": 9
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776208,
+              "bytes": 8
+            },
+            {
+              "offset": 776336,
+              "bytes": 8
+            },
+            {
+              "offset": 776800,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777440,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 851512,
+            "location": {
+              "offset": 796216,
+              "bytes": 4837
+            },
+            "sha256": "463eae02434b126bc01fc4aa5b1efd88fcb53313b05d180a199bfe064273cefd"
+          }
+        },
+        {
+          "index": 9,
+          "type": {
+            "kind": "id",
+            "id": 3
+          },
+          "name": {
+            "kind": "id",
+            "id": 10
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776208,
+              "bytes": 8
+            },
+            {
+              "offset": 776344,
+              "bytes": 8
+            },
+            {
+              "offset": 776824,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777456,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 856352,
+            "location": {
+              "offset": 801056,
+              "bytes": 16936
+            },
+            "sha256": "83e1da080a4c85ba6c53a8b73a88a43bda96f0af2f63565aeacc8020c57fb711"
+          }
+        },
+        {
+          "index": 10,
+          "type": {
+            "kind": "id",
+            "id": 3
+          },
+          "name": {
+            "kind": "id",
+            "id": 11
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776208,
+              "bytes": 8
+            },
+            {
+              "offset": 776352,
+              "bytes": 8
+            },
+            {
+              "offset": 776848,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777472,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 873288,
+            "location": {
+              "offset": 817992,
+              "bytes": 9640
+            },
+            "sha256": "1b9e2b76fb8a6306d71a58e8277e61cf775b329f259833b48539dabc55564dde"
+          }
+        },
+        {
+          "index": 11,
+          "type": {
+            "kind": "id",
+            "id": 3
+          },
+          "name": {
+            "kind": "id",
+            "id": 12
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776208,
+              "bytes": 8
+            },
+            {
+              "offset": 776360,
+              "bytes": 8
+            },
+            {
+              "offset": 776872,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777488,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 882928,
+            "location": {
+              "offset": 827632,
+              "bytes": 4264
+            },
+            "sha256": "e1cdcfc343bd2be7111edf269de89a61f6bed13a5780a79fec57110350d2b175"
+          }
+        },
+        {
+          "index": 12,
+          "type": {
+            "kind": "id",
+            "id": 3
+          },
+          "name": {
+            "kind": "id",
+            "id": 13
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776208,
+              "bytes": 8
+            },
+            {
+              "offset": 776368,
+              "bytes": 8
+            },
+            {
+              "offset": 776896,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777504,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 887192,
+            "location": {
+              "offset": 831896,
+              "bytes": 1128
+            },
+            "sha256": "c98be6a1843a183920435a4ebcfcd9e8b1595b05aa7eb74e646fde7e2a22145b"
+          }
+        },
+        {
+          "index": 13,
+          "type": {
+            "kind": "id",
+            "id": 6
+          },
+          "name": {
+            "kind": "id",
+            "id": 4086
+          },
+          "language": {
+            "kind": "id",
+            "id": 0
+          },
+          "entry_locations": [
+            {
+              "offset": 776216,
+              "bytes": 8
+            },
+            {
+              "offset": 776392,
+              "bytes": 8
+            },
+            {
+              "offset": 776920,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777520,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 888320,
+            "location": {
+              "offset": 833024,
+              "bytes": 1016
+            },
+            "sha256": "6bb30c8a1df395a8e73321f5feb010ad66b1440f85df19b0b66611d8c029730a"
+          }
+        },
+        {
+          "index": 14,
+          "type": {
+            "kind": "id",
+            "id": 6
+          },
+          "name": {
+            "kind": "id",
+            "id": 4087
+          },
+          "language": {
+            "kind": "id",
+            "id": 0
+          },
+          "entry_locations": [
+            {
+              "offset": 776216,
+              "bytes": 8
+            },
+            {
+              "offset": 776400,
+              "bytes": 8
+            },
+            {
+              "offset": 776944,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777536,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 889336,
+            "location": {
+              "offset": 834040,
+              "bytes": 732
+            },
+            "sha256": "91a2703df665f2d3201c6a5071fafb0b9aef1f7cf2ee36c53ba1d463251b1d90"
+          }
+        },
+        {
+          "index": 15,
+          "type": {
+            "kind": "id",
+            "id": 6
+          },
+          "name": {
+            "kind": "id",
+            "id": 4088
+          },
+          "language": {
+            "kind": "id",
+            "id": 0
+          },
+          "entry_locations": [
+            {
+              "offset": 776216,
+              "bytes": 8
+            },
+            {
+              "offset": 776408,
+              "bytes": 8
+            },
+            {
+              "offset": 776968,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777552,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 890068,
+            "location": {
+              "offset": 834772,
+              "bytes": 1072
+            },
+            "sha256": "a33f03dda00385bdf0b927b77ab2d02256f5dbb3d1e973a4bacd49a8e835d497"
+          }
+        },
+        {
+          "index": 16,
+          "type": {
+            "kind": "id",
+            "id": 6
+          },
+          "name": {
+            "kind": "id",
+            "id": 4089
+          },
+          "language": {
+            "kind": "id",
+            "id": 0
+          },
+          "entry_locations": [
+            {
+              "offset": 776216,
+              "bytes": 8
+            },
+            {
+              "offset": 776416,
+              "bytes": 8
+            },
+            {
+              "offset": 776992,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777568,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 891140,
+            "location": {
+              "offset": 835844,
+              "bytes": 1100
+            },
+            "sha256": "86c9c0f8051440577615ce48dea198071272529bb7202e1be19cd89b54a41501"
+          }
+        },
+        {
+          "index": 17,
+          "type": {
+            "kind": "id",
+            "id": 6
+          },
+          "name": {
+            "kind": "id",
+            "id": 4090
+          },
+          "language": {
+            "kind": "id",
+            "id": 0
+          },
+          "entry_locations": [
+            {
+              "offset": 776216,
+              "bytes": 8
+            },
+            {
+              "offset": 776424,
+              "bytes": 8
+            },
+            {
+              "offset": 777016,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777584,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 892240,
+            "location": {
+              "offset": 836944,
+              "bytes": 724
+            },
+            "sha256": "51209c8034cd5c2127a7b877a3280699d6bad965bcc102e830420c836f535c97"
+          }
+        },
+        {
+          "index": 18,
+          "type": {
+            "kind": "id",
+            "id": 6
+          },
+          "name": {
+            "kind": "id",
+            "id": 4091
+          },
+          "language": {
+            "kind": "id",
+            "id": 0
+          },
+          "entry_locations": [
+            {
+              "offset": 776216,
+              "bytes": 8
+            },
+            {
+              "offset": 776432,
+              "bytes": 8
+            },
+            {
+              "offset": 777040,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777600,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 892964,
+            "location": {
+              "offset": 837668,
+              "bytes": 184
+            },
+            "sha256": "22296669c2c50d3fdfee9de9f7730d0a5cc498b7cc54cd2aa8ded74d7e69f654"
+          }
+        },
+        {
+          "index": 19,
+          "type": {
+            "kind": "id",
+            "id": 6
+          },
+          "name": {
+            "kind": "id",
+            "id": 4092
+          },
+          "language": {
+            "kind": "id",
+            "id": 0
+          },
+          "entry_locations": [
+            {
+              "offset": 776216,
+              "bytes": 8
+            },
+            {
+              "offset": 776440,
+              "bytes": 8
+            },
+            {
+              "offset": 777064,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777616,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 893148,
+            "location": {
+              "offset": 837852,
+              "bytes": 156
+            },
+            "sha256": "3c45c82b39b3c90c9c22342a8f6be98073faf1dcd26dbc578b3a6fa9a499cb46"
+          }
+        },
+        {
+          "index": 20,
+          "type": {
+            "kind": "id",
+            "id": 6
+          },
+          "name": {
+            "kind": "id",
+            "id": 4093
+          },
+          "language": {
+            "kind": "id",
+            "id": 0
+          },
+          "entry_locations": [
+            {
+              "offset": 776216,
+              "bytes": 8
+            },
+            {
+              "offset": 776448,
+              "bytes": 8
+            },
+            {
+              "offset": 777088,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777632,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 893304,
+            "location": {
+              "offset": 838008,
+              "bytes": 884
+            },
+            "sha256": "2e6d8102640132ccabd2fa3c3a61c77c2b41a80d7f60013cf7149819c2b5c9d2"
+          }
+        },
+        {
+          "index": 21,
+          "type": {
+            "kind": "id",
+            "id": 6
+          },
+          "name": {
+            "kind": "id",
+            "id": 4094
+          },
+          "language": {
+            "kind": "id",
+            "id": 0
+          },
+          "entry_locations": [
+            {
+              "offset": 776216,
+              "bytes": 8
+            },
+            {
+              "offset": 776456,
+              "bytes": 8
+            },
+            {
+              "offset": 777112,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777648,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 894188,
+            "location": {
+              "offset": 838892,
+              "bytes": 920
+            },
+            "sha256": "b33f156b0a8ce96c7182dfb6afa9f6a7020433a6e16ca21f6092ba03695bdd12"
+          }
+        },
+        {
+          "index": 22,
+          "type": {
+            "kind": "id",
+            "id": 6
+          },
+          "name": {
+            "kind": "id",
+            "id": 4095
+          },
+          "language": {
+            "kind": "id",
+            "id": 0
+          },
+          "entry_locations": [
+            {
+              "offset": 776216,
+              "bytes": 8
+            },
+            {
+              "offset": 776464,
+              "bytes": 8
+            },
+            {
+              "offset": 777136,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777664,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 895108,
+            "location": {
+              "offset": 839812,
+              "bytes": 872
+            },
+            "sha256": "734b698aafc2cfabfd0750c88498022d650f6ee025250dc8795de56a6e122445"
+          }
+        },
+        {
+          "index": 23,
+          "type": {
+            "kind": "id",
+            "id": 6
+          },
+          "name": {
+            "kind": "id",
+            "id": 4096
+          },
+          "language": {
+            "kind": "id",
+            "id": 0
+          },
+          "entry_locations": [
+            {
+              "offset": 776216,
+              "bytes": 8
+            },
+            {
+              "offset": 776472,
+              "bytes": 8
+            },
+            {
+              "offset": 777160,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777680,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 895980,
+            "location": {
+              "offset": 840684,
+              "bytes": 676
+            },
+            "sha256": "351e7d3c756242cde2e4a2bef16d636d5e073e0cf3e9cfa2b1da1efccd7806ae"
+          }
+        },
+        {
+          "index": 24,
+          "type": {
+            "kind": "id",
+            "id": 10
+          },
+          "name": {
+            "kind": "name",
+            "name": "DVCLAL",
+            "utf16le_hex": "4400560043004c0041004c00",
+            "location": {
+              "offset": 777792,
+              "bytes": 14
+            }
+          },
+          "language": {
+            "kind": "id",
+            "id": 0
+          },
+          "entry_locations": [
+            {
+              "offset": 776224,
+              "bytes": 8
+            },
+            {
+              "offset": 776496,
+              "bytes": 8
+            },
+            {
+              "offset": 777184,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777696,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 896656,
+            "location": {
+              "offset": 841360,
+              "bytes": 16
+            },
+            "sha256": "10ca7c7ba673f29383bc50d1becb5fbeddddecaa6109de088da9a94c74d4f1c4"
+          }
+        },
+        {
+          "index": 25,
+          "type": {
+            "kind": "id",
+            "id": 10
+          },
+          "name": {
+            "kind": "name",
+            "name": "PACKAGEINFO",
+            "utf16le_hex": "5000410043004b0041004700450049004e0046004f00",
+            "location": {
+              "offset": 777806,
+              "bytes": 24
+            }
+          },
+          "language": {
+            "kind": "id",
+            "id": 0
+          },
+          "entry_locations": [
+            {
+              "offset": 776224,
+              "bytes": 8
+            },
+            {
+              "offset": 776504,
+              "bytes": 8
+            },
+            {
+              "offset": 777208,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777712,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 896672,
+            "location": {
+              "offset": 841376,
+              "bytes": 784
+            },
+            "sha256": "dfce236a2088f4fc6942fc74d8529e9285da32eddeecd9143c799861645ccfce"
+          }
+        },
+        {
+          "index": 26,
+          "type": {
+            "kind": "id",
+            "id": 10
+          },
+          "name": {
+            "kind": "id",
+            "id": 11111
+          },
+          "language": {
+            "kind": "id",
+            "id": 0
+          },
+          "entry_locations": [
+            {
+              "offset": 776224,
+              "bytes": 8
+            },
+            {
+              "offset": 776512,
+              "bytes": 8
+            },
+            {
+              "offset": 777232,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777728,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 897456,
+            "location": {
+              "offset": 842160,
+              "bytes": 44
+            },
+            "sha256": "5b47276a8c54c6b5d444986e53f9f064f5a6948b0ce17fc2aa28136f22280105"
+          }
+        },
+        {
+          "index": 27,
+          "type": {
+            "kind": "id",
+            "id": 14
+          },
+          "name": {
+            "kind": "name",
+            "name": "MAINICON",
+            "utf16le_hex": "4d00410049004e00490043004f004e00",
+            "location": {
+              "offset": 777830,
+              "bytes": 18
+            }
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776232,
+              "bytes": 8
+            },
+            {
+              "offset": 776536,
+              "bytes": 8
+            },
+            {
+              "offset": 777256,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777744,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 897500,
+            "location": {
+              "offset": 842204,
+              "bytes": 188
+            },
+            "sha256": "81341db39d8fdec0bd34960423a41a5e2ba5c5830b957f070d1563580b52011b"
+          }
+        },
+        {
+          "index": 28,
+          "type": {
+            "kind": "id",
+            "id": 16
+          },
+          "name": {
+            "kind": "id",
+            "id": 1
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776240,
+              "bytes": 8
+            },
+            {
+              "offset": 776560,
+              "bytes": 8
+            },
+            {
+              "offset": 777280,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777760,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 897688,
+            "location": {
+              "offset": 842392,
+              "bytes": 1412
+            },
+            "sha256": "5b7a8d544a8758de1d101108a87c922fce372a16ac53097a83f40d1dc7e938f5"
+          }
+        },
+        {
+          "index": 29,
+          "type": {
+            "kind": "id",
+            "id": 24
+          },
+          "name": {
+            "kind": "id",
+            "id": 1
+          },
+          "language": {
+            "kind": "id",
+            "id": 1033
+          },
+          "entry_locations": [
+            {
+              "offset": 776248,
+              "bytes": 8
+            },
+            {
+              "offset": 776584,
+              "bytes": 8
+            },
+            {
+              "offset": 777304,
+              "bytes": 8
+            }
+          ],
+          "data_entry_location": {
+            "offset": 777776,
+            "bytes": 16
+          },
+          "code_page": 0,
+          "reserved": 0,
+          "payload": {
+            "rva": 899100,
+            "location": {
+              "offset": 843804,
+              "bytes": 1960
+            },
+            "sha256": "75bb01fe4bafdef22d879aaea5b85d1165a30ec0e558536e1b4c6002c4730d5d"
+          }
+        }
+      ],
+      "icon_groups": [
+        {
+          "resource_index": 27,
+          "images": [
+            {
+              "location": {
+                "offset": 842210,
+                "bytes": 14
+              },
+              "width": 64,
+              "height": 64,
+              "color_count": 16,
+              "reserved": 0,
+              "planes": 1,
+              "bit_count": 4,
+              "declared_bytes": 2664,
+              "resource_id": 1,
+              "candidate_resource_indices": [
+                0
+              ],
+              "same_language_resource_index": 0,
+              "size_matches": true
+            },
+            {
+              "location": {
+                "offset": 842224,
+                "bytes": 14
+              },
+              "width": 48,
+              "height": 48,
+              "color_count": 16,
+              "reserved": 0,
+              "planes": 1,
+              "bit_count": 4,
+              "declared_bytes": 1640,
+              "resource_id": 2,
+              "candidate_resource_indices": [
+                1
+              ],
+              "same_language_resource_index": 1,
+              "size_matches": true
+            },
+            {
+              "location": {
+                "offset": 842238,
+                "bytes": 14
+              },
+              "width": 32,
+              "height": 32,
+              "color_count": 16,
+              "reserved": 0,
+              "planes": 1,
+              "bit_count": 4,
+              "declared_bytes": 744,
+              "resource_id": 3,
+              "candidate_resource_indices": [
+                2
+              ],
+              "same_language_resource_index": 2,
+              "size_matches": true
+            },
+            {
+              "location": {
+                "offset": 842252,
+                "bytes": 14
+              },
+              "width": 16,
+              "height": 16,
+              "color_count": 16,
+              "reserved": 0,
+              "planes": 1,
+              "bit_count": 4,
+              "declared_bytes": 296,
+              "resource_id": 4,
+              "candidate_resource_indices": [
+                3
+              ],
+              "same_language_resource_index": 3,
+              "size_matches": true
+            },
+            {
+              "location": {
+                "offset": 842266,
+                "bytes": 14
+              },
+              "width": 64,
+              "height": 64,
+              "color_count": 0,
+              "reserved": 0,
+              "planes": 1,
+              "bit_count": 8,
+              "declared_bytes": 5672,
+              "resource_id": 5,
+              "candidate_resource_indices": [
+                4
+              ],
+              "same_language_resource_index": 4,
+              "size_matches": true
+            },
+            {
+              "location": {
+                "offset": 842280,
+                "bytes": 14
+              },
+              "width": 48,
+              "height": 48,
+              "color_count": 0,
+              "reserved": 0,
+              "planes": 1,
+              "bit_count": 8,
+              "declared_bytes": 3752,
+              "resource_id": 6,
+              "candidate_resource_indices": [
+                5
+              ],
+              "same_language_resource_index": 5,
+              "size_matches": true
+            },
+            {
+              "location": {
+                "offset": 842294,
+                "bytes": 14
+              },
+              "width": 32,
+              "height": 32,
+              "color_count": 0,
+              "reserved": 0,
+              "planes": 1,
+              "bit_count": 8,
+              "declared_bytes": 2216,
+              "resource_id": 7,
+              "candidate_resource_indices": [
+                6
+              ],
+              "same_language_resource_index": 6,
+              "size_matches": true
+            },
+            {
+              "location": {
+                "offset": 842308,
+                "bytes": 14
+              },
+              "width": 16,
+              "height": 16,
+              "color_count": 0,
+              "reserved": 0,
+              "planes": 1,
+              "bit_count": 8,
+              "declared_bytes": 1384,
+              "resource_id": 8,
+              "candidate_resource_indices": [
+                7
+              ],
+              "same_language_resource_index": 7,
+              "size_matches": true
+            },
+            {
+              "location": {
+                "offset": 842322,
+                "bytes": 14
+              },
+              "width": 0,
+              "height": 0,
+              "color_count": 0,
+              "reserved": 0,
+              "planes": 1,
+              "bit_count": 32,
+              "declared_bytes": 4837,
+              "resource_id": 9,
+              "candidate_resource_indices": [
+                8
+              ],
+              "same_language_resource_index": 8,
+              "size_matches": true
+            },
+            {
+              "location": {
+                "offset": 842336,
+                "bytes": 14
+              },
+              "width": 64,
+              "height": 64,
+              "color_count": 0,
+              "reserved": 0,
+              "planes": 1,
+              "bit_count": 32,
+              "declared_bytes": 16936,
+              "resource_id": 10,
+              "candidate_resource_indices": [
+                9
+              ],
+              "same_language_resource_index": 9,
+              "size_matches": true
+            },
+            {
+              "location": {
+                "offset": 842350,
+                "bytes": 14
+              },
+              "width": 48,
+              "height": 48,
+              "color_count": 0,
+              "reserved": 0,
+              "planes": 1,
+              "bit_count": 32,
+              "declared_bytes": 9640,
+              "resource_id": 11,
+              "candidate_resource_indices": [
+                10
+              ],
+              "same_language_resource_index": 10,
+              "size_matches": true
+            },
+            {
+              "location": {
+                "offset": 842364,
+                "bytes": 14
+              },
+              "width": 32,
+              "height": 32,
+              "color_count": 0,
+              "reserved": 0,
+              "planes": 1,
+              "bit_count": 32,
+              "declared_bytes": 4264,
+              "resource_id": 12,
+              "candidate_resource_indices": [
+                11
+              ],
+              "same_language_resource_index": 11,
+              "size_matches": true
+            },
+            {
+              "location": {
+                "offset": 842378,
+                "bytes": 14
+              },
+              "width": 16,
+              "height": 16,
+              "color_count": 0,
+              "reserved": 0,
+              "planes": 1,
+              "bit_count": 32,
+              "declared_bytes": 1128,
+              "resource_id": 13,
+              "candidate_resource_indices": [
+                12
+              ],
+              "same_language_resource_index": 12,
+              "size_matches": true
+            }
+          ]
+        }
+      ],
+      "coverage": {
+        "status": "complete",
+        "examined_entries": 66,
+        "resources": 30
+      },
+      "limitations": [
+        "Static PE32/PE32+ type/name/language resource inventory; payloads other than RT_GROUP_ICON remain opaque.",
+        "Icon candidates are resource-table relationships. Language fallback, image decoding and actual shell/window loading are not observed.",
+        "Exact shared byte ranges are retained; non-identical overlapping resource structures or payloads are rejected."
+      ]
+    },
+    "confidence": "observed",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Static PE32/PE32+ type/name/language resource inventory; payloads other than RT_GROUP_ICON remain opaque.",
+      "Icon candidates are resource-table relationships. Language fallback, image decoding and actual shell/window loading are not observed.",
+      "Exact shared byte ranges are retained; non-identical overlapping resource structures or payloads are rejected."
+    ],
+    "relationship_coverage": null,
+    "locations": [
+      {
+        "kind": "artifact-path",
+        "path": "C:/Users/invot/OneDrive/Desktop/Cableguys - ShaperBox 3.6.3 Demo Setup.exe"
+      }
+    ],
+    "evidence_links": []
+  }
+}
