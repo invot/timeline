@@ -1,6 +1,6 @@
 # timeline
 
-A VST3 and standalone time-shaping effect for Windows and macOS, with the charcoal/pastel visual language of voxline, SightLine, and humline. Original C++20/JUCE implementation; the supplied commercial plugin and its resources are not included in the build.
+A time-shaping effect for Windows and macOS in VST3 and standalone formats, with Audio Unit available on macOS. It uses the charcoal/pastel visual language of voxline, SightLine, and humline. Original C++20/JUCE implementation; the supplied commercial plugin and its resources are not included in the build.
 
 Draw a 17-point delay curve, choose a cycle from 1/16 note to four bars, and adjust depth, wet/dry mix, smoothing, and output. Six starting patterns: Clean, Repeat, Freeze, Reverse, Tape stop, Half shift. MIDI notes can restart the cycle. Curve points and controls support host automation and session recall.
 
@@ -19,7 +19,7 @@ The standalone editor with a rising time curve.
 
 ## Build
 
-Download the Windows installer or VST3 ZIP from the [latest release](https://github.com/invot/timeline/releases/latest). Each successful push to `main` replaces that release and moves the `latest` tag to the built commit. The same packages are also saved as GitHub Actions artifacts.
+Download the Windows installer, VST3 ZIP, or macOS ZIP from the [latest release](https://github.com/invot/timeline/releases/latest). Each successful push to `main` replaces that release and moves the `latest` tag to the built commit. The same packages are also saved as GitHub Actions artifacts.
 
 For a standalone checkout, install JUCE 8.0.6 into the repo's ignored `.tools` directory.
 
@@ -43,15 +43,33 @@ The VST3 bundle and standalone executable are under `build/windows-msvc/Timeline
 
 ### macOS
 
-Install the Xcode command-line tools with `xcode-select --install` and install CMake 3.22 or later.
+Download `timeline-macOS.zip` for macOS 11 or later on Apple Silicon or Intel.
+It contains the VST3, Audio Unit, and standalone app. The bundles are ad-hoc
+signed. [Latest release](https://github.com/invot/timeline/releases/latest)
+
+- For Logic Pro and GarageBand, copy the complete `timeline.component` to
+  `~/Library/Audio/Plug-Ins/Components/`, then reopen the host. To validate the
+  installed Audio Unit in Terminal, run `auval -v aumf Tmln Cdbx`.
+- For VST3 hosts, copy `timeline.vst3` to `~/Library/Audio/Plug-Ins/VST3/` and rescan.
+- To run the standalone app, open `timeline.app` or copy it to `/Applications`.
+
+To build locally, install the Xcode Command Line Tools (`xcode-select --install`),
+CMake 3.22 or later, and JUCE 8.0.6. Set `TIMELINE_JUCE_DIR` to an existing JUCE
+checkout or use `.tools/JUCE-8.0.6`.
 
 ```sh
-bash build-macos.sh
-bash build-macos.sh tests
-bash build-macos.sh smoke
+bash build-macos.sh build       # build and package all three formats
+bash build-macos.sh tests       # run the headless checks; JUCE is optional
+bash build-macos.sh smoke       # run the editor checks and render screenshots
+bash build-macos.sh clean build # remove the macOS build tree before building
 ```
 
-The build creates `VST3/timeline.vst3` and `Standalone/timeline.app` under `build/macos/Timeline_artefacts/Release/` for the local architecture.
+The bundles are under `build/macos/Timeline_artefacts/Release/` in `VST3/`, `AU/`,
+and `Standalone/`. The script copies the Audio Unit to `dist/timeline.component`
+and writes `dist/timeline-macOS.zip`. Set `TIMELINE_MACOS_ARCHITECTURES=arm64` or
+`x86_64` for a single-architecture build. Set `JOBS` or pass a job count as the
+second argument to control build parallelism. `MACOSX_DEPLOYMENT_TARGET` defaults
+to `11.0`.
 
 ## Using the curve
 

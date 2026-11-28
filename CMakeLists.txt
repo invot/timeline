@@ -37,7 +37,7 @@ if(EXISTS "${TIMELINE_JUCE_DIR}/CMakeLists.txt")
         IS_MIDI_EFFECT FALSE
         EDITOR_WANTS_KEYBOARD_FOCUS FALSE
         COPY_PLUGIN_AFTER_BUILD FALSE
-        FORMATS VST3 Standalone
+        FORMATS VST3 AU Standalone
         VST3_CATEGORIES "Fx" "Delay")
     target_sources(Timeline PRIVATE Source/PluginProcessor.cpp Source/PluginEditor.cpp ${TIMELINE_CORE})
     target_include_directories(Timeline PRIVATE Source)
