@@ -25,8 +25,7 @@ void TimeEngine::prepare(double sampleRate)
 
 void TimeEngine::reset()
 {
-    for (auto& channel : history) std::fill(channel.begin(), channel.end(), 0.0f);
-    writeIndex = 0;
+    writeIndex = samplesWritten = 0;
     runningPhase = delayNow = oldDelay = previousTarget = previousStep = 0.0;
     mixNow = gainNow = 1.0f;
     fadeRemaining = 0;
@@ -51,12 +50,14 @@ float TimeEngine::read(std::size_t channel, double delay) const noexcept
 {
     const auto size = history[channel].size();
     delay = std::clamp(delay, 0.0, static_cast<double>(size - 3));
-    double position = static_cast<double>(writeIndex) - delay;
-    if (position < 0.0) position += static_cast<double>(size);
-    const auto a = static_cast<std::size_t>(position);
-    const auto b = (a + 1) % size;
-    const auto fraction = static_cast<float>(position - static_cast<double>(a));
-    return history[channel][a] * (1.0f - fraction) + history[channel][b] * fraction;
+    const auto whole = static_cast<std::size_t>(delay);
+    if (whole >= samplesWritten) return 0.0f;
+
+    const auto newer = (writeIndex + size - whole) % size;
+    const auto older = newer == 0 ? size - 1 : newer - 1;
+    const auto fraction = static_cast<float>(delay - static_cast<double>(whole));
+    const float olderSample = whole + 1 < samplesWritten ? history[channel][older] : 0.0f;
+    return history[channel][newer] * (1.0f - fraction) + olderSample * fraction;
 }
 
 void TimeEngine::process(float* left, float* right, int count, const Settings& s,
@@ -64,7 +65,7 @@ void TimeEngine::process(float* left, float* right, int count, const Settings& s
 {
     if (left == nullptr || count <= 0 || history[0].empty()) return;
     const double bpm = bounded(s.bpm, 120.0, 20.0, 999.0);
-    const double beats = bounded(s.cycleBeats, 4.0, 0.0625, 64.0);
+    const double beats = std::max(std::isfinite(s.cycleBeats) ? s.cycleBeats : 4.0, 0.0625);
     const double cycleSamples = rate * 60.0 * beats / bpm;
     const double delayRange = std::min(cycleSamples, static_cast<double>(history[0].size() - 3));
     const double depth = bounded(s.depth, 1.0, 0.0, 1.0);
@@ -74,7 +75,7 @@ void TimeEngine::process(float* left, float* right, int count, const Settings& s
     const double slew = smoothMs <= 0.0 ? 1.0 : 1.0 - std::exp(-1.0 / (rate * smoothMs * 0.001));
     const float gainSlew = static_cast<float>(1.0 - std::exp(-1.0 / (rate * 0.005)));
     if (retrigger) runningPhase = 0.0;
-    if (hostPlaying && !s.midiTrigger && std::isfinite(ppq)) runningPhase = wrap(ppq / beats);
+    if (hostPlaying && !s.midiTrigger && std::isfinite(ppq)) runningPhase = wrap(std::fmod(ppq, beats) / beats);
     if (!initialised) { mixNow = mixTarget; gainNow = gainTarget; }
 
     for (int sample = 0; sample < count; ++sample)
@@ -83,6 +84,7 @@ void TimeEngine::process(float* left, float* right, int count, const Settings& s
         const float dryR = right != nullptr ? safeSample(right[sample]) : dryL;
         history[0][writeIndex] = dryL;
         history[1][writeIndex] = dryR;
+        if (samplesWritten < history[0].size()) ++samplesWritten;
         const double target = curveAt(runningPhase) * depth * delayRange;
         const double step = target - previousTarget;
         if (!initialised)

@@ -52,6 +52,13 @@ int main()
     timeline::TimeEngine delay;
     delay.prepare(8000.0);
     std::array<float, 17> curve;
+    curve.fill(1.0e-20f);
+    delay.setCurve(curve);
+    float firstSample = 1.0f;
+    delay.process(&firstSample, nullptr, 1, settings, 0.0, true);
+    check(near(firstSample, 1.0f), "tiny positive delay at the ring boundary reads the current sample");
+    delay.reset();
+
     curve.fill(0.25f); // 1000 samples at 8 kHz, 120 BPM, one beat
     delay.setCurve(curve);
     std::vector<float> left(3000, 0.0f), right(3000, 0.0f);

@@ -20,6 +20,12 @@ TimelineProcessor::TimelineProcessor(): AudioProcessor(BusesProperties().withInp
     for(size_t i=0;i<controls.size();++i)controls[i]=state.getRawParameterValue(ids[i]);
 }
 void TimelineProcessor::prepareToPlay(double sr,int) { engine.prepare(sr); }
+void TimelineProcessor::reset() {
+    engine.reset();
+    trigger.store(false);
+    displayPhase.store(0.0f);
+    meter.store(0.0f);
+}
 bool TimelineProcessor::isBusesLayoutSupported(const BusesLayout& l) const { return (l.getMainInputChannelSet()==juce::AudioChannelSet::mono() || l.getMainInputChannelSet()==juce::AudioChannelSet::stereo()) && l.getMainInputChannelSet()==l.getMainOutputChannelSet(); }
 std::array<float,17> TimelineProcessor::curve() const { std::array<float,17> c{}; for(size_t i=0;i<c.size();++i)c[i]=curveParameters[i]->load();return c; }
 void TimelineProcessor::setValue(const juce::String& id,float v) { if(auto* p=state.getParameter(id))p->setValueNotifyingHost(p->convertTo0to1(v)); }
@@ -40,15 +46,35 @@ void TimelineProcessor::pattern(int n) {
 void TimelineProcessor::processBlock(juce::AudioBuffer<float>& b,juce::MidiBuffer& midi) {
     juce::ScopedNoDenormals noDenormals;
     if(b.getNumChannels()==0)return;
-    double ppq=0;bool playing=false;
-    tempo=controls[0]->load();
-    if(auto* ph=getPlayHead())if(auto pos=ph->getPosition()) {
-        if(auto bpm=pos->getBpm())tempo=*bpm;
-        if(auto q=pos->getPpqPosition()){ppq=*q;playing=pos->getIsPlaying();}
-    }
+    constexpr double lengths[]{.25, .5, 1, 2, 4, 8, 16};
+    const int length = juce::jlimit(0, 6, static_cast<int>(controls[1]->load()));
+    const int bars = length >= 4 ? 1 << (length - 4) : 0;
     timeline::Settings s;
-    constexpr double lengths[]{.25,.5,1,2,4,8,16};
-    s.bpm=tempo;s.cycleBeats=lengths[juce::jlimit(0,6,(int)controls[1]->load())];
+    s.bpm = controls[0]->load();
+    s.cycleBeats = lengths[length];
+    double ppq = 0.0;
+    bool playing = false;
+    if (auto* hostPlayHead = getPlayHead()) {
+        if (auto position = hostPlayHead->getPosition()) {
+            if (auto bpm = position->getBpm()) s.bpm = *bpm;
+            if (auto hostPpq = position->getPpqPosition()) {
+                ppq = *hostPpq;
+                playing = position->getIsPlaying();
+            }
+            if (auto timeSignature = position->getTimeSignature(); bars > 0 && timeSignature
+                && timeSignature->numerator > 0 && timeSignature->denominator > 0) {
+                const double beatsPerBar = 4.0 * timeSignature->numerator / timeSignature->denominator;
+                s.cycleBeats = bars * beatsPerBar;
+                if (auto barStart = position->getPpqPositionOfLastBarStart(); barStart && std::isfinite(*barStart)) {
+                    const auto barCount = position->getBarCount();
+                    // Without a host bar count, estimate it from the current meter and PPQ origin.
+                    const double barInCycle = barCount ? static_cast<double>(*barCount % bars)
+                                                       : std::fmod(std::floor(*barStart / beatsPerBar + 0.5), bars);
+                    ppq = ppq - *barStart + barInCycle * beatsPerBar;
+                }
+            }
+        }
+    }
     s.depth=controls[2]->load();s.mix=controls[3]->load();s.smoothMs=controls[4]->load();s.outputDb=controls[5]->load();s.midiTrigger=controls[6]->load()>.5f;
     engine.setCurve(curve());
     bool fire=trigger.exchange(false);
@@ -57,14 +83,19 @@ void TimelineProcessor::processBlock(juce::AudioBuffer<float>& b,juce::MidiBuffe
     auto run=[&](int end,bool retrigger) {
         if(end<=offset)return;
         auto* l=b.getWritePointer(0,offset);auto* r=b.getNumChannels()>1?b.getWritePointer(1,offset):nullptr;
-        engine.process(l,r,end-offset,s,ppq+offset*tempo/(60*getSampleRate()),playing,retrigger);
+        engine.process(l,r,end-offset,s,ppq,playing,retrigger);
         offset=end;
     };
-    for(const auto meta:midi)if(meta.getMessage().isNoteOn()&&s.midiTrigger) {
-        run(juce::jlimit(offset,b.getNumSamples(),meta.samplePosition),fire);fire=true;
+    if (s.midiTrigger) {
+        for (const auto meta : midi) {
+            if (meta.numBytes == 3 && (meta.data[0] & 0xf0) == 0x90 && meta.data[2] != 0) {
+                run(juce::jlimit(offset, b.getNumSamples(), meta.samplePosition), fire);
+                fire = true;
+            }
+        }
     }
     run(b.getNumSamples(),fire);midi.clear();
-    displayPhase.store(engine.phase());displayBpm.store(tempo);
+    displayPhase.store(engine.phase());displayBpm.store(s.bpm);
     meter.store(b.getMagnitude(0,b.getNumSamples()));
 }
 void TimelineProcessor::getStateInformation(juce::MemoryBlock& b) { auto xml=state.copyState().createXml();copyXmlToBinary(*xml,b); }

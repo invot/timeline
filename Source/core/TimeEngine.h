@@ -35,7 +35,7 @@ private:
     double curveAt(double phase) const noexcept;
     std::array<std::vector<float>, 2> history;
     std::array<float, 17> curve {};
-    std::size_t writeIndex = 0;
+    std::size_t writeIndex = 0, samplesWritten = 0;
     double rate = 44100.0, runningPhase = 0.0;
     double delayNow = 0.0, oldDelay = 0.0, previousTarget = 0.0, previousStep = 0.0;
     float mixNow = 1.0f, gainNow = 1.0f;

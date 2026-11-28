@@ -8,6 +8,7 @@ public:
     TimelineProcessor();
     void prepareToPlay(double, int) override;
     void releaseResources() override {}
+    void reset() override;
     void processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&) override;
     bool isBusesLayoutSupported(const BusesLayout&) const override;
     juce::AudioProcessorEditor* createEditor() override;
@@ -37,5 +38,4 @@ private:
     timeline::TimeEngine engine;
     std::array<std::atomic<float>*,17> curveParameters{};
     std::array<std::atomic<float>*,7> controls{};
-    double tempo=120;
 };
