@@ -4,6 +4,19 @@ A Windows VST3 and standalone time-shaping effect, with the charcoal/pastel visu
 
 Draw a 17-point delay curve, choose a cycle from 1/16 note to four bars, and adjust depth, wet/dry mix, smoothing, and output. Six starting patterns: Clean, Repeat, Freeze, Reverse, Tape stop, Half shift. MIDI notes can restart the cycle. Curve points and controls support host automation and session recall.
 
+## Screenshots
+
+![timeline standalone editor showing the time curve, starting points, cycle selector, and depth/mix/smooth/output/free tempo controls](docs/screenshots/timeline.png)
+
+The standalone editor with a rising time curve.
+
+| Clean | Freeze | Reverse | Tape stop |
+|:---:|:---:|:---:|:---:|
+| ![Clean starting pattern: a flat curve across the cycle](docs/screenshots/timeline-clean.png) | ![Freeze starting pattern: a single rise across the cycle](docs/screenshots/timeline-freeze.png) | ![Reverse starting pattern: a two-cycle sawtooth](docs/screenshots/timeline-reverse.png) | ![Tape stop starting pattern: a slow rise easing to a stop](docs/screenshots/timeline-tape-stop.png) |
+| Flat line: playback passes through | Full-cycle rise: the source position is held | Two steep rises: playback reverses | Easing rise: playback slows into the stop |
+
+`.\build.ps1 smoke` regenerates this image and the gallery at `docs/screenshots/`.
+
 ## Build
 
 The default Windows build reuses `../SightLine/.tools/JUCE-8.0.6`, its MinGW compiler, and bundled CMake. From PowerShell:

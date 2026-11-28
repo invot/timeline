@@ -47,7 +47,8 @@ if(EXISTS "${TIMELINE_JUCE_DIR}/CMakeLists.txt")
         if(MSVC)
             set(CMAKE_RC_FLAGS "${CMAKE_RC_FLAGS} /I\"${CMAKE_CURRENT_SOURCE_DIR}/Source/platform\"")
         else()
-            set(CMAKE_RC_FLAGS "${CMAKE_RC_FLAGS} --include-dir=${CMAKE_CURRENT_SOURCE_DIR}/Source/platform")
+            set_source_files_properties(Source/platform/win_manifest.rc Source/platform/dll_manifest.rc
+                PROPERTIES COMPILE_FLAGS "--include-dir=${CMAKE_CURRENT_SOURCE_DIR}/Source/platform")
         endif()
     endif()
     target_link_libraries(Timeline PRIVATE juce::juce_audio_utils

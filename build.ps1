@@ -27,7 +27,7 @@ if ($Target -eq 'tests') {
 } elseif ($Target -eq 'smoke') {
     & $cmake --build $buildPath --target TimelineSmoke -j $Jobs
     if ($LASTEXITCODE -ne 0) { throw 'Smoke build failed' }
-    & (Join-Path $buildPath 'TimelineSmoke.exe') --snapshot (Join-Path $taskRoot 'docs\screenshots\timeline.png')
+    & (Join-Path $buildPath 'TimelineSmoke.exe') --snapshot (Join-Path $taskRoot 'docs\screenshots\timeline.png') --snapshot-dir (Join-Path $taskRoot 'docs\screenshots')
     if ($LASTEXITCODE -ne 0) { throw 'Smoke checks failed' }
 } else {
     & $cmake --build $buildPath -j $Jobs
